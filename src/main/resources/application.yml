@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: 11-oneToManyRelation-JPA1
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/sbms
+    username: root
+    password: Ritesh@2218
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
